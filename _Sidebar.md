@@ -1,3 +1,3 @@
 [[Home]]
 
-[[Profile Editing]]
+[[Profile]]
