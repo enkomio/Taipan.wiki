@@ -1,3 +1,8 @@
 [[Home]]
 
-[[Profile]]
+* [[Profile]]
+  * HttpRequestorSettings
+  * CrawlerSettings
+  * VulnerabilityScannerSettings
+  * WebAppFingerprinterSettings
+  * ResourceDiscovererSettings
