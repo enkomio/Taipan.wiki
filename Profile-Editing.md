@@ -1,0 +1,1 @@
+Here you can find the documentation related to how to configure the Taipan profile XML file. This file contains all the information related to a single scan.
